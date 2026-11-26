@@ -1,0 +1,7 @@
+; Synthetic disassembly listing
+00401000  mov eax, 0x7c0dfcaa
+00401005  cmp ecx, 0EC0E4E8Eh
+0040100B  cmp edx, -0x6e5035ac
+00401011  mov ebx, 753A4FCh
+00401016  mov esi, 0xDEADBEEF ; Unrelated constant
+0040101B  nop                ; Comment contains 0x7946C61B
